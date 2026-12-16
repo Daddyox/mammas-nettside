@@ -21,17 +21,16 @@ function tittel(i) {
 
 // Brukes som beskrivelse for skjermlesere, f.eks. "Uten tittel XII, 2023"
 function kortNavn(i) {
-  const t = tittel(i);
-  return t ? t + ", " + VERK[i].aar : String(VERK[i].aar);
+  return [tittel(i), VERK[i].aar].filter(Boolean).join(", ");
 }
 
 // Linjene under maleriet: år, teknikk, mål – og pris eller "Solgt" hvis det er fylt inn
 function detaljLinjer(verk) {
-  const linjer = [
-    `<span>${verk.aar}</span>`,
-    `<span>${verk.teknikk}</span>`,
-    `<span>${verk.hoyde} × ${verk.bredde} cm</span>`,
-  ];
+  // År og teknikk vises bare hvis de er fylt inn i verk.js
+  const linjer = [];
+  if (verk.aar) linjer.push(`<span>${verk.aar}</span>`);
+  if (verk.teknikk) linjer.push(`<span>${verk.teknikk}</span>`);
+  linjer.push(`<span>${verk.hoyde} × ${verk.bredde} cm</span>`);
   if (verk.solgt) {
     linjer.push(`<span class="verk-pris verk-solgt">Solgt</span>`);
   } else if (verk.pris) {

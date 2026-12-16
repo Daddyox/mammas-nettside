@@ -217,7 +217,8 @@ function visKandidat(i) {
   const paVeggen = henger.some((h) => h.i === i);
   velgerInfo.innerHTML =
     `<span class="hjem-velger-tittel">${kortNavn(i)}</span>` +
-    `<span>${verk.teknikk}</span><span>${verk.hoyde} × ${verk.bredde} cm</span>` +
+    (verk.teknikk ? `<span>${verk.teknikk}</span>` : "") +
+    `<span>${verk.hoyde} × ${verk.bredde} cm</span>` +
     (paVeggen ? `<span class="hjem-velger-merknad">Henger allerede på veggen</span>` : "");
   velgerKnapper.forEach((k, nr) => {
     k.classList.toggle("valgt", nr === i);

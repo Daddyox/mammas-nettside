@@ -14,3 +14,7 @@ Thumbs.db
 
 # Søppelfiler Mac lager (om noen åpner prosjektet på en Mac)
 .DS_Store
+
+# Originalbilder rett fra telefonen – for store for nettet.
+# Bare de nedskalerte versjonene i bilder/ skal på GitHub.
+bilder-malerier/
