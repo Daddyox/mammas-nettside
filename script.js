@@ -190,3 +190,17 @@ visning.addEventListener("touchend", (h) => {
   if (Math.abs(avstand) > 50) visVerk(aktivtVerk + (avstand < 0 ? 1 : -1));
   sveipStart = null;
 });
+
+// ---------------------------------------------------------
+//  E-POST, SKJULT FOR SPAM-ROBOTER
+//  Adressen står baklengs og i to deler i index.html.
+//  Her snus den riktig vei og settes sammen med @.
+//  Vil du bytte adresse: skriv den nye baklengs i
+//  data-navn (før @) og data-domene (etter @).
+// ---------------------------------------------------------
+document.querySelectorAll("a.epost[data-navn]").forEach(function (lenke) {
+  const snu = function (tekst) { return tekst.split("").reverse().join(""); };
+  const adresse = snu(lenke.dataset.navn) + "\u0040" + snu(lenke.dataset.domene);
+  lenke.href = "mailto:" + adresse;
+  lenke.textContent = adresse;
+});
