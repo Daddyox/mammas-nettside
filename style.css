@@ -126,6 +126,16 @@ a {
   object-fit: cover;
 }
 
+.portrett-figur {
+  margin: 0;
+}
+
+.portrett-foto {
+  margin-top: 0.75rem;
+  font-size: 0.8rem;
+  color: var(--grafitt);
+}
+
 .portrett-plass {
   font-size: 0.9rem;
   color: var(--grafitt);

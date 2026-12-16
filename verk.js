@@ -29,10 +29,10 @@ const TITTELTYPE = "uten-tittel";
 
 // FYLL INN: årstall og teknikk når mamma har fortalt dem
 const VERK = [
-  { fil: "oloey-01.jpg", bredde: 140, hoyde: 120 }, // IMG_E5066 – SJEKK MÅL (fotoet tyder på ca. 160 × 120)
+  { fil: "oloey-01.jpg", bredde: 140, hoyde: 120 }, // IMG_E5066
   { fil: "oloey-02.jpg", bredde: 130, hoyde: 130 }, // IMG_E5067
   { fil: "oloey-03.jpg", bredde: 40,  hoyde: 30  }, // IMG_E5068
-  { fil: "oloey-04.jpg", bredde: 40,  hoyde: 50  }, // IMG_E5069 – SJEKK MÅL (fotoet tyder på ca. 40 × 60)
+  { fil: "oloey-04.jpg", bredde: 40,  hoyde: 50  }, // IMG_E5069
   { fil: "oloey-05.jpg", bredde: 200, hoyde: 100 }, // IMG_E5070
   { fil: "oloey-06.jpg", bredde: 50,  hoyde: 40  }, // IMG_E5071
   { fil: "oloey-07.jpg", bredde: 100, hoyde: 150 }, // IMG_E5072

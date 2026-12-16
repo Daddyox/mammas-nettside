@@ -18,3 +18,6 @@ Thumbs.db
 # Originalbilder rett fra telefonen – for store for nettet.
 # Bare de nedskalerte versjonene i bilder/ skal på GitHub.
 bilder-malerier/
+
+# Originalbilder av mamma – bare bilder/portrett.jpg skal på GitHub
+Bilder av mamma*/
